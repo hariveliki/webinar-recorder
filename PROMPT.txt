@@ -1,0 +1,1 @@
+Record the Siemens webinar now. Follow ~/Dev/webinar-recorder/RUNBOOK.md: start the recording, check on it every few minutes, stop it at the end, and tell me where the file is.
