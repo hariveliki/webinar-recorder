@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One recording run, step by step</title>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --color-paper: #f5f5f5; --color-ink: #2d3142; --color-muted: #4f5d75; --color-accent: #bf4520;
+      --font-sans: 'Geist', system-ui, sans-serif;
+      --font-serif: 'Instrument Serif', 'Noto Serif', serif;
+      --font-mono: 'Geist Mono', ui-monospace, monospace;
+    }
+    body { font-family: var(--font-sans); background: var(--color-paper); color: var(--color-ink);
+      min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 3rem 2rem; }
+    .frame { max-width: 1200px; width: 100%; }
+    .diagram-container { width: 100%; overflow-x: auto; }
+    .eyebrow { font-family: var(--font-mono); font-size: 0.66rem; font-weight: 500; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--color-muted); margin-bottom: 0.5rem; }
+    h1 { font-family: var(--font-serif); font-size: clamp(1.5rem, 2.4vw + 0.75rem, 2rem); font-weight: 400;
+      letter-spacing: -0.02em; line-height: 1.15; color: var(--color-ink); margin-bottom: 1.5rem; }
+    .caption { max-width: 70ch; margin-top: 1.25rem; font-size: 0.9rem; line-height: 1.55; color: var(--color-muted); }
+    svg { width: 100%; min-width: 960px; display: block; }
+    @media print { .diagram-container { overflow-x: visible; } svg { min-width: 0; } }
+  </style>
+</head>
+<body>
+  <div class="frame">
+    <p class="eyebrow">Sequence · Webinar recorder</p>
+    <h1>One recording run, step by step</h1>
+    <div class="diagram-container">
+      <svg viewBox="0 0 960 700" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="sequence-title sequence-desc">
+        <title id="sequence-title">One recording run, step by step</title>
+        <desc id="sequence-desc">One recording run in time order: Claude Code starts rec.py, rec.py starts OBS recording, Claude clicks play, Chrome streams picture and sound to OBS, Claude checks status every five minutes, then stops and receives the file path.</desc>
+        <defs>
+          <marker id="arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4f5d75"/></marker>
+          <marker id="arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#bf4520"/></marker>
+          <marker id="arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2e5aa8"/></marker>
+          <marker id="arrow-open" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polyline points="0 0, 8 3, 0 6" fill="none" stroke="#4f5d75" stroke-width="1.2"/></marker>
+        </defs>
+        <rect width="100%" height="100%" fill="#f5f5f5"/>
+<line x1="100" y1="112" x2="100" y2="620" stroke="rgba(45,49,66,0.20)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="340" y1="112" x2="340" y2="620" stroke="rgba(45,49,66,0.20)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="580" y1="112" x2="580" y2="620" stroke="rgba(45,49,66,0.20)" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="820" y1="112" x2="820" y2="620" stroke="rgba(45,49,66,0.20)" stroke-width="1" stroke-dasharray="3,3"/>
+<rect x="76" y="352" width="528" height="144" rx="4" fill="rgba(45,49,66,0.02)" stroke="rgba(45,49,66,0.22)" stroke-width="1"/>
+<rect x="76" y="352" width="40" height="16" rx="2" fill="#f5f5f5" stroke="rgba(45,49,66,0.22)" stroke-width="1"/>
+<text x="96" y="364" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.12em">LOOP</text>
+<text x="88" y="386" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.04em">[every ~5 min until the player reaches the end]</text>
+<rect x="576" y="152" width="8" height="112" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="0.8"/>
+<rect x="816" y="184" width="8" height="48" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="0.8"/>
+<rect x="816" y="312" width="8" height="16" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="0.8"/>
+<rect x="576" y="400" width="8" height="48" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="0.8"/>
+<rect x="576" y="520" width="8" height="80" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="0.8"/>
+<rect x="816" y="552" width="8" height="16" fill="rgba(45,49,66,0.06)" stroke="#4f5d75" stroke-width="0.8"/>
+<line x1="340" y1="160" x2="576" y2="160" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="429" y="142" width="58" height="12" rx="2" fill="#f5f5f5"/><text x="458.0" y="151" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">RUN START</text>
+<line x1="584" y1="192" x2="816" y2="192" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="660" y="174" width="81" height="12" rx="2" fill="#f5f5f5"/><text x="700.0" y="183" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">CONNECT+LOGIN</text>
+<line x1="584" y1="224" x2="816" y2="224" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="657" y="206" width="86" height="12" rx="2" fill="#f5f5f5"/><text x="700.0" y="215" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">WINDOW, RECORD</text>
+<line x1="576" y1="256" x2="340" y2="256" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<rect x="434" y="238" width="47" height="12" rx="2" fill="#f5f5f5"/><text x="458.0" y="247" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">STARTED</text>
+<line x1="340" y1="288" x2="100" y2="288" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="188" y="270" width="64" height="12" rx="2" fill="#f5f5f5"/><text x="220.0" y="279" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">CLICK PLAY</text>
+<line x1="100" y1="320" x2="816" y2="320" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow-open)"/>
+<rect x="420" y="302" width="81" height="12" rx="2" fill="#f5f5f5"/><text x="460" y="311" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">PICTURE+SOUND</text>
+<line x1="340" y1="408" x2="576" y2="408" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="437" y="390" width="42" height="12" rx="2" fill="#f5f5f5"/><text x="458.0" y="399" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">STATUS</text>
+<line x1="576" y1="440" x2="340" y2="440" stroke="#4f5d75" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<rect x="432" y="422" width="53" height="12" rx="2" fill="#f5f5f5"/><text x="458.0" y="431" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">TIME, MB</text>
+<line x1="340" y1="472" x2="100" y2="472" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="185" y="454" width="70" height="12" rx="2" fill="#f5f5f5"/><text x="220.0" y="463" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">READ PLAYER</text>
+<line x1="340" y1="528" x2="576" y2="528" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="443" y="510" width="30" height="12" rx="2" fill="#f5f5f5"/><text x="458.0" y="519" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">STOP</text>
+<line x1="584" y1="560" x2="816" y2="560" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<rect x="665" y="542" width="70" height="12" rx="2" fill="#f5f5f5"/><text x="700.0" y="551" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">STOP RECORD</text>
+<line x1="576" y1="592" x2="340" y2="592" stroke="#bf4520" stroke-width="1.2" marker-end="url(#arrow-accent)"/>
+<rect x="429" y="574" width="58" height="12" rx="2" fill="#f5f5f5"/><text x="458.0" y="583" fill="#5a6580" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="0.06em">FILE PATH</text>
+<rect x="20" y="64" width="160" height="48" rx="6" fill="#f5f5f5"/>
+<rect x="20" y="64" width="160" height="48" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="100.0" y="87.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Chrome</text>
+<text x="100.0" y="103.0" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">webinar player</text>
+<rect x="260" y="64" width="160" height="48" rx="6" fill="#f5f5f5"/>
+<rect x="260" y="64" width="160" height="48" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="340.0" y="87.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">Claude Code</text>
+<text x="340.0" y="103.0" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">the agent</text>
+<rect x="500" y="64" width="160" height="48" rx="6" fill="#f5f5f5"/>
+<rect x="500" y="64" width="160" height="48" rx="6" fill="#ffffff" stroke="#2d3142" stroke-width="1"/>
+<text x="580.0" y="87.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">rec.py</text>
+<text x="580.0" y="103.0" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">uv run script</text>
+<rect x="740" y="64" width="160" height="48" rx="6" fill="#f5f5f5"/>
+<rect x="740" y="64" width="160" height="48" rx="6" fill="rgba(191,69,32,0.08)" stroke="#bf4520" stroke-width="1"/>
+<text x="820.0" y="87.0" fill="#2d3142" font-size="12" font-weight="600" font-family="'Geist', system-ui, sans-serif" text-anchor="middle">OBS</text>
+<text x="820.0" y="103.0" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace" text-anchor="middle">recorder, :4455</text>
+<line x1="24" y1="648" x2="936" y2="648" stroke="rgba(45,49,66,0.10)" stroke-width="0.8"/>
+<text x="24" y="668" fill="#4f5d75" font-size="8" font-family="'Geist Mono', ui-monospace, monospace" letter-spacing="0.14em">LEGEND</text>
+<line x1="100" y1="665" x2="128" y2="665" stroke="#4f5d75" stroke-width="1.2" marker-end="url(#arrow)"/>
+<text x="136" y="668" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Call</text>
+<line x1="200" y1="665" x2="228" y2="665" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+<text x="236" y="668" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Return</text>
+<line x1="370" y1="665" x2="398" y2="665" stroke="#4f5d75" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-open)"/>
+<text x="406" y="668" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Continuous stream</text>
+<line x1="560" y1="665" x2="588" y2="665" stroke="#bf4520" stroke-width="1.2" marker-end="url(#arrow-accent)"/>
+<text x="596" y="668" fill="#4f5d75" font-size="9" font-family="'Geist Mono', ui-monospace, monospace">Result for the user</text>
+      </svg>
+    </div>
+    <p class="caption">Before the first message, Claude seeks the player to 0:00 and keeps it paused. In the WINDOW, RECORD message, rec.py also starts caffeinate; STOP RECORD ends it. Between the first and the last rec.py call, no script runs: OBS records on its own, and Claude only checks in through the loop.</p>
+  </div>
+</body>
+</html>
