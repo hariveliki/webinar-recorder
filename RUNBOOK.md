@@ -39,14 +39,16 @@ even with the Mac muted.
 
 ## Extract frames (optional, after step 8)
 
-Use the CTE skill `cte-skills:video-to-agent-notes`. Its script finds scene changes (slide changes):
+Use the CTE skill `cte-skills:video-to-agent-notes`. Its script finds scene changes (slide changes).
+Each recording gets its own folder `frames/<recording name>/`, so recordings never mix:
 
 ```
+REC="2026-11-12 21-12-59"   # file name without .mov
 ~/Dev/gitlab/cteapps/cte-skills/skills/video-to-agent-notes/scripts/extract_frames.sh \
-  "<recording>.mov" /tmp/siemens-webinar-frames 0.03
+  "recordings/$REC.mov" "frames/$REC" 0.03
 ```
 
-- Output: `NNN_MMmSSs.png` (order and timestamp). Copy the result to `frames/` in this folder.
+- Output: `NNN_MMmSSs.png` (order and timestamp) in that folder. The skill's `frames.md` goes there too.
 - Threshold `0.03` fits slides. Aim for 5 to 60 frames: too many, raise it; slides missing, lower it.
 - The skill can also read every frame and write a timestamped `frames.md`.
 
