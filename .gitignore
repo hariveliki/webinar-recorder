@@ -3,3 +3,5 @@
 frames/
 recordings/
 *.mov
+.DS_Store
+__pycache__/
